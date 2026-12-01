@@ -5,7 +5,17 @@
 
 <div align="center">
   <img src="Screenshots/inkveil-demo.gif" alt="InkVeil translating a 2-page Japanese manga spread with live font resizing and Peek mode" width="850">
+
+
+  ## Install
+* **Microsoft Edge Add-ons:** [Install InkVeil on Edge](https://microsoftedge.microsoft.com/addons/detail/ichmogfmckeejacnpmjpokamebogclec)
+* **Chrome / Brave / Arc (Manual Load):** Download or clone this repository and load the `extension/` folder via `chrome://extensions` (Developer Mode)
+
+
 </div>
+
+
+
 ---
 
 ## Table of Contents
